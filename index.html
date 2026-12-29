@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>老林 · AI 作品集 —— 把 AI 想法，做成能跑起来的产品</title>
+<meta name="description" content="老林的 AI 项目作品集：10 个真实可运行的项目，涵盖手写 Agent、可溯源知识库、本地 AI 办公助手、实时多人游戏、AI 视频流水线与策略验证工具。">
+<meta name="author" content="老林">
+<meta name="theme-color" content="#07080a">
+<meta property="og:type" content="website">
+<meta property="og:title" content="老林 · AI 作品集">
+<meta property="og:description" content="10 个 AI 项目：从手写 Agent 内核、可溯源知识库，到 4K 短视频流水线和实时多人游戏。">
+<meta property="og:image" content="assets/img/huacaiju-home.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23d2f45c'/%3E%3Ctext x='32' y='45' font-size='34' font-weight='800' text-anchor='middle' fill='%230e1400' font-family='PingFang SC, Microsoft YaHei, sans-serif'%3E%E6%9E%97%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+<a class="skip-link" href="#projects">跳到项目列表</a>
+<div class="progress" id="progress" aria-hidden="true"></div>
+
+<!-- ======================= NAV ======================= -->
+<header class="nav" id="nav">
+  <div class="nav-inner">
+    <a class="logo" href="#top" aria-label="老林 AI 作品集 首页">
+      <span class="logo-mark" aria-hidden="true">林</span>
+      <span class="logo-text">
+        <b>老林</b>
+        <span>AI PORTFOLIO</span>
+      </span>
+    </a>
+    <nav class="nav-links" aria-label="主导航">
+      <a href="#projects" data-nav="projects">项目</a>
+      <a href="#capabilities" data-nav="capabilities">能力</a>
+      <a href="#about" data-nav="about">关于</a>
+      <a href="#contact" data-nav="contact">联系</a>
+    </nav>
+    <div class="nav-cta">
+      <a class="btn btn-ghost btn-sm" href="https://github.com/westsonGoogle" target="_blank" rel="noopener">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5C5.65.5.5 5.65.5 12a11.5 11.5 0 0 0 7.86 10.92c.58.1.79-.25.79-.56v-2c-3.2.7-3.87-1.37-3.87-1.37-.52-1.33-1.28-1.68-1.28-1.68-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.68 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.41-2.69 5.38-5.25 5.67.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5z"/></svg>
+        GitHub
+      </a>
+    </div>
+    <button class="nav-toggle" id="navToggle" aria-label="打开菜单" aria-expanded="false" aria-controls="mobileMenu">
+      <span></span>
+    </button>
+  </div>
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="#projects">项目 <span>10</span></a>
+    <a href="#capabilities">能力 <span>04</span></a>
+    <a href="#about">关于 <span>01</span></a>
+    <a href="#contact">联系 <span>→</span></a>
+    <a href="https://github.com/westsonGoogle" target="_blank" rel="noopener">GitHub <span>↗</span></a>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- ======================= HERO ======================= -->
+  <section class="hero" aria-label="开场">
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
+        <span class="pill"><span class="dot" aria-hidden="true"></span>2026 · AI 独立开发者作品集</span>
+        <h1>把 AI 想法，<br>做成<span class="grad">能跑起来</span><br>的产品。</h1>
+        <p class="hero-lead">
+          我是老林，独立开发者。这里收录了我今年做的 <strong>10 个 AI 项目</strong> ——
+          从手写 Agent 内核、可溯源的知识库，到日更 4K 短视频流水线和实时多人游戏。
+          <strong>每一个都真实可运行、可验证。</strong>
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#projects">
+            浏览项目
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M6 13l6 6 6-6"/></svg>
+          </a>
+          <a class="btn btn-ghost" href="https://github.com/westsonGoogle" target="_blank" rel="noopener">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5C5.65.5.5 5.65.5 12a11.5 11.5 0 0 0 7.86 10.92c.58.1.79-.25.79-.56v-2c-3.2.7-3.87-1.37-3.87-1.37-.52-1.33-1.28-1.68-1.28-1.68-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.68 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.41-2.69 5.38-5.25 5.67.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5z"/></svg>
+            在 GitHub 找到我
+          </a>
+        </div>
+        <ul class="hero-stats">
+          <li><b>10</b><span>个项目 · 全部真实落地</span></li>
+          <li><b>3<i> 个</i></b><span>GitHub 开源仓库</span></li>
+          <li><b>50<i>+</i></b><span>条 AI 成片 · 4K / 竖屏</span></li>
+          <li><b>100<i>%</i></b><span>引用忠实度 · 30 题评测</span></li>
+        </ul>
+      </div>
+
+      <div class="hero-visual" aria-hidden="true">
+        <div class="orb"></div>
+        <div class="ring"></div>
+        <div class="hero-phone hp-a"><img src="assets/img/huacaiju-draw.jpg" alt="" width="780" height="1700" decoding="async"></div>
+        <div class="hero-phone hp-b"><img src="assets/img/cold-owl.jpg" alt="" width="1080" height="1920" decoding="async"></div>
+        <div class="hero-phone hp-c"><img src="assets/img/sing-sun.jpg" alt="" width="720" height="1280" decoding="async"></div>
+        <div class="float-chip fc-1"><b>已上线</b><span>画猜局 · 扫码即玩</span></div>
+        <div class="float-chip fc-2"><b>4K · 15s</b><span>冷知识 · 每日更新</span></div>
+        <div class="float-chip fc-3"><b>RAG</b><span>每个回答都有出处</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================= MARQUEE ======================= -->
+  <div class="marquee" aria-hidden="true">
+    <div class="marquee-track">
+      <div class="marquee-group">
+        <span>Hand-written Agent</span><i>✦</i>
+        <span>Agentic RAG</span><i>✦</i>
+        <span>BM25</span><i>✦</i>
+        <span>FastAPI + SSE</span><i>✦</i>
+        <span>SQLite</span><i>✦</i>
+        <span>Vue 3 + Socket.IO</span><i>✦</i>
+        <span>MiniMax-H3</span><i>✦</i>
+        <span>FFmpeg Pipeline</span><i>✦</i>
+        <span>4K Vertical Video</span><i>✦</i>
+        <span>Chrome CDP Render</span><i>✦</i>
+        <span>Docker</span><i>✦</i>
+        <span>GitHub Actions</span><i>✦</i>
+        <span>TypeScript</span><i>✦</i>
+        <span>Chinese TTS</span><i>✦</i>
+      </div>
+      <div class="marquee-group">
+        <span>Hand-written Agent</span><i>✦</i>
+        <span>Agentic RAG</span><i>✦</i>
+        <span>BM25</span><i>✦</i>
+        <span>FastAPI + SSE</span><i>✦</i>
+        <span>SQLite</span><i>✦</i>
+        <span>Vue 3 + Socket.IO</span><i>✦</i>
+        <span>MiniMax-H3</span><i>✦</i>
+        <span>FFmpeg Pipeline</span><i>✦</i>
+        <span>4K Vertical Video</span><i>✦</i>
+        <span>Chrome CDP Render</span><i>✦</i>
+        <span>Docker</span><i>✦</i>
+        <span>GitHub Actions</span><i>✦</i>
+        <span>TypeScript</span><i>✦</i>
+        <span>Chinese TTS</span><i>✦</i>
+      </div>
+    </div>
+  </div>
+
+  <!-- ======================= PROJECTS ======================= -->
+  <section class="section" id="projects">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="eyebrow">Selected Projects</span>
+        <h2>精选项目 <em>· 从内核到成品</em></h2>
+        <p>十个项目，四条主线：Agent 与可溯源 RAG、AI 视频生产、AI 应用、数据与效率工具。点开任意卡片，看它解决了什么问题、怎么做、做到了什么程度。</p>
+      </div>
+
+      <div class="filter-bar reveal" id="filterBar" role="tablist" aria-label="项目分类筛选"></div>
+
+      <div class="project-grid" id="projectGrid" aria-live="polite"></div>
+      <noscript>
+        <p style="color:#c2c6cf;margin-top:24px">项目列表需要启用 JavaScript 才能查看，也可以直接访问 <a href="https://github.com/westsonGoogle" style="color:#d2f45c">GitHub</a> 查看开源仓库。</p>
+      </noscript>
+    </div>
+  </section>
+
+  <!-- ======================= CAPABILITIES ======================= -->
+  <section class="band" id="capabilities">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="eyebrow">What I Do</span>
+        <h2>我能把什么，<em>做成什么</em></h2>
+        <p>不走「只调 API」的捷径：Agent 循环、检索、渲染、打包，每一层都自己写一遍、测一遍，再做成别人能直接用的东西。</p>
+      </div>
+
+      <div class="cap-grid">
+        <article class="cap-card reveal">
+          <div class="cap-top">
+            <span class="cap-num">01</span>
+            <span class="cap-icon" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 17l6-5-6-5M12 19h8"/></svg></span>
+          </div>
+          <h3>Agent 内核与工具调用</h3>
+          <p>不用框架手写 while 循环、tool calling、SSE 流式解析与沙箱工具，配离线测试与 CI。知道每一行为什么这么写，出问题能定位到函数。</p>
+          <div class="cap-tags"><span>Python</span><span>FastAPI</span><span>SSE</span><span>pytest</span></div>
+        </article>
+
+        <article class="cap-card reveal">
+          <div class="cap-top">
+            <span class="cap-num">02</span>
+            <span class="cap-icon" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h5"/><circle cx="16.5" cy="15.5" r="3.2"/><path d="M19 18l2.2 2.2"/></svg></span>
+          </div>
+          <h3>可溯源的 RAG</h3>
+          <p>Agentic RAG、中文友好的 BM25、引用绑定真实文件与行号，再用固定评测集量化召回、忠实度与拒答率 —— 幻觉变得可审计。</p>
+          <div class="cap-tags"><span>BM25</span><span>SQLite</span><span>Agentic RAG</span><span>Eval</span></div>
+        </article>
+
+        <article class="cap-card reveal">
+          <div class="cap-top">
+            <span class="cap-num">03</span>
+            <span class="cap-icon" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l9 5-9 5-9-5 9-5z"/><path d="M3 13l9 5 9-5"/><path d="M3 17.5l9 5 9-5" opacity=".45"/></svg></span>
+          </div>
+          <h3>全栈产品与本地优先</h3>
+          <p>实时多人游戏、本地 AI 工作台、双击即用的桌面交付，以及从落地页、定价到自动打包发布的产品化流程。</p>
+          <div class="cap-tags"><span>Vue 3</span><span>Socket.IO</span><span>Docker</span><span>单文件 Web</span></div>
+        </article>
+
+        <article class="cap-card reveal">
+          <div class="cap-top">
+            <span class="cap-num">04</span>
+            <span class="cap-icon" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="M10 9.3v5.4l4.6-2.7L10 9.3z"/></svg></span>
+          </div>
+          <h3>生成式视频流水线</h3>
+          <p>逐帧卡通渲染、图生视频、TTS、混音、字幕与 4K 包装；把找素材、验片、授权署名都做成可检查的流水线，支撑每日更新。</p>
+          <div class="cap-tags"><span>FFmpeg</span><span>MiniMax-H3</span><span>Chrome CDP</span><span>TTS</span></div>
+        </article>
+      </div>
+
+      <dl class="stack-panel reveal" aria-label="技术栈">
+        <div class="stack-row">
+          <dt>语言</dt>
+          <dd><span>Python</span><span>TypeScript</span><span>JavaScript</span><span>HTML / CSS</span></dd>
+        </div>
+        <div class="stack-row">
+          <dt>后端</dt>
+          <dd><span>FastAPI</span><span>Express</span><span>Socket.IO</span><span>SSE</span><span>SQLite</span></dd>
+        </div>
+        <div class="stack-row">
+          <dt>前端</dt>
+          <dd><span>Vue 3</span><span>原生 HTML / CSS / JS</span><span>Canvas 动画</span><span>响应式 / 移动端</span></dd>
+        </div>
+        <div class="stack-row">
+          <dt>AI / 检索</dt>
+          <dd><span>OpenAI 兼容接口</span><span>Tool Calling</span><span>Agentic RAG</span><span>BM25</span><span>MiniMax-H3</span><span>TTS</span></dd>
+        </div>
+        <div class="stack-row">
+          <dt>数据与媒体</dt>
+          <dd><span>pandas</span><span>openpyxl</span><span>matplotlib</span><span>FFmpeg</span><span>Chrome CDP</span></dd>
+        </div>
+        <div class="stack-row">
+          <dt>工程与部署</dt>
+          <dd><span>Docker</span><span>GitHub Actions</span><span>GitHub Pages</span><span>pytest</span><span>ruff</span><span>uv</span></dd>
+        </div>
+      </dl>
+    </div>
+  </section>
+
+  <!-- ======================= ABOUT / CONTACT ======================= -->
+  <section class="section section-tight" id="about">
+    <div class="wrap">
+      <div class="about-grid">
+        <div class="about-copy reveal">
+          <span class="eyebrow">About</span>
+          <h2 style="margin:18px 0 22px;font-size:clamp(28px,3.2vw,40px);line-height:1.2;letter-spacing:-0.03em;font-weight:800;text-wrap:balance;">独立开发者，<br>也是把想法落地的全栈工程师。</h2>
+          <p>我是<strong>老林</strong>，一名全栈 / AI 应用开发者。我做项目习惯从一个很小的内核开始，然后把一件事完整做完：手写 Agent 循环、把 RAG 的引用做到可审计、把一条短视频的每一帧和每一分钱算清楚。</p>
+          <p>这个作品集里的 10 个项目，有的是开源仓库，有的是已经打包好、双击就能用的本地工具，也有的上架成了可交付的产品模板。它们共同的点是：<strong>不只停在 Demo</strong>，而是再往前走一步 —— 到能运行、能验证、能被别人用。</p>
+          <p>我也乐于把过程中踩过的坑写下来：哪些方法被数据证伪了、哪些提示词写法真的有效、哪些功能是用户真正会用的。</p>
+          <div class="about-facts">
+            <div><b>2026</b><span>从 0 到 1 完成 10 个项目</span></div>
+            <div><b>3 个</b><span>公开 GitHub 仓库 · westsonGoogle</span></div>
+            <div><b>4 条线</b><span>Agent · 视频 · 应用 · 工具</span></div>
+          </div>
+        </div>
+
+        <aside class="contact-card reveal" id="contact" aria-label="联系方式">
+          <h3>聊聊？</h3>
+          <p>AI 应用开发、知识库 / Agent 落地、视频生成流水线，或者只是想聊聊某个想法 —— 都欢迎找我。通常 24 小时内回复。</p>
+          <ul class="contact-list">
+            <li>
+              <button class="contact-row" type="button" data-copy="Westson_Lin" aria-label="复制微信号 Westson_Lin">
+                <span class="ci" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.4 8.4 0 0 1-9 8.4 9.3 9.3 0 0 1-3.2-.6L3 21l1.8-4.8A8.1 8.1 0 0 1 3 11.5 8.4 8.4 0 0 1 12 3a8.4 8.4 0 0 1 9 8.5z"/><path d="M8.5 10.5h.01M15.5 10.5h.01" stroke-width="2.6"/></svg></span>
+                <span class="cl"><small>微信 · WeChat</small><b>Westson_Lin</b></span>
+                <span class="cr">点击复制</span>
+              </button>
+            </li>
+            <li>
+              <button class="contact-row" type="button" data-copy="472245791@qq.com" aria-label="复制邮箱 472245791@qq.com">
+                <span class="ci" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="M3.5 7l8.5 6 8.5-6"/></svg></span>
+                <span class="cl"><small>邮箱 · Email</small><b>472245791@qq.com</b></span>
+                <span class="cr">点击复制</span>
+              </button>
+            </li>
+            <li>
+              <a class="contact-row" href="https://github.com/westsonGoogle" target="_blank" rel="noopener">
+                <span class="ci" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5C5.65.5.5 5.65.5 12a11.5 11.5 0 0 0 7.86 10.92c.58.1.79-.25.79-.56v-2c-3.2.7-3.87-1.37-3.87-1.37-.52-1.33-1.28-1.68-1.28-1.68-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.68 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.41-2.69 5.38-5.25 5.67.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5z"/></svg></span>
+                <span class="cl"><small>GitHub · 代码与开源</small><b>@westsonGoogle</b></span>
+                <span class="cr">↗</span>
+              </a>
+            </li>
+          </ul>
+          <div class="qr-box">
+            <img src="assets/img/wechat-qr.jpg" alt="老林的微信二维码" width="600" height="600" loading="lazy">
+            <div>
+              <b>扫码加微信</b>
+              <span>备注「AI 项目」更快通过。<br>也欢迎先发邮件聊聊你的想法。</span>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================= FOOTER ======================= -->
+  <footer class="footer">
+    <div class="wrap footer-inner">
+      <span>© 2026 老林 · AI 作品集</span>
+      <span class="mid">Vanilla HTML / CSS / JS · 0 依赖 · Hosted on GitHub Pages</span>
+      <a class="to-top" href="#top">回到顶部 ↑</a>
+    </div>
+  </footer>
+</main>
+
+<!-- ======================= MODAL ======================= -->
+<div class="modal" id="modal" hidden>
+  <div class="modal-backdrop" data-close-modal></div>
+  <div class="modal-panel" role="dialog" aria-modal="true" aria-labelledby="modalTitle" id="modalPanel"></div>
+</div>
+
+<!-- ======================= LIGHTBOX ======================= -->
+<div class="lightbox" id="lightbox" hidden role="dialog" aria-modal="true" aria-label="图片预览">
+  <span class="lb-count" id="lbCount"></span>
+  <button class="lb-btn lb-close" id="lbClose" type="button" aria-label="关闭预览">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg>
+  </button>
+  <button class="lb-btn lb-prev" id="lbPrev" type="button" aria-label="上一张">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 5l-7 7 7 7"/></svg>
+  </button>
+  <img id="lbImg" src="" alt="">
+  <button class="lb-btn lb-next" id="lbNext" type="button" aria-label="下一张">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 5l7 7-7 7"/></svg>
+  </button>
+  <p class="lb-cap" id="lbCap"></p>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script src="assets/js/projects.js"></script>
+<script src="assets/js/app.js"></script>
+</body>
+</html>
