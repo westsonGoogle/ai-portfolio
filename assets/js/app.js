@@ -352,7 +352,7 @@
 
   function closeLightbox() {
     lightbox.hidden = true;
-    lbImg.src = "";
+    lbImg.removeAttribute("src");
     var closeBtn = $(".m-close", modalPanel);
     if (closeBtn) closeBtn.focus({ preventScroll: true });
   }
